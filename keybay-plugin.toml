@@ -1,0 +1,9 @@
+id = "typofix"
+name = "Typofix (Romaji Typo Corrector)"
+version = "0.1.0"
+description = "Real-time raw-keystroke romaji typo correction middleware between Keymap and Preedit (Conformer-Transducer INT8)"
+plugins = ["plugins/mw-typofix.ts"]
+
+[native]
+cargo_manifest = "Cargo.toml"
+library_name = "keybay_typofix_plugin"

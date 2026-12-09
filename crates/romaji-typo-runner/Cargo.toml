@@ -1,0 +1,11 @@
+[package]
+name = "romaji-typo-runner"
+version = "0.1.0"
+edition = "2024"
+description = "Lightweight CPU ONNX INT8 runner for Conformer-Transducer romaji typo correction"
+
+[dependencies]
+anyhow = "1"
+ort = { version = "2.0.0-rc.10", default-features = false, features = ["load-dynamic"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

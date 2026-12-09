@@ -1,0 +1,19 @@
+[package]
+name = "keybay-typofix"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "keybay_typofix_plugin"
+crate-type = ["cdylib"]
+
+[dependencies]
+anyhow = "1"
+romaji-typo-runner = { path = "crates/romaji-typo-runner" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = "symbols"
